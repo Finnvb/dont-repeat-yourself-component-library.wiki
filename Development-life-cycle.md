@@ -15,6 +15,32 @@ Voor deze opdracht heb ik de meeste tijd besteed aan de bouwfase. Met behulp van
 	import SmallFooter from 'ilojo-bar-components/components/SmallFooter.svelte';
 ```
 
+```
+<section>
+		<div>
+		<StoryPlateBtn
+			storyPlateImage={'goldplate.png'}
+			storyLink={'overview'}
+			storyLinkText={'Discover Stories'}
+			color={'#593a08'}
+			height={'7rem'}
+		/>
+
+		<StoryPlateBtn
+		storyPlateImage={'goldplate2.png'}
+		storyLink={'form'}
+		storyLinkText={'Create Story'}
+		color={'#101010'}
+		height={'5rem'}
+	/>
+	</div>
+
+		<img src="cdf-1950s.png" alt="Ilojo-bar" />
+
+		<Clock />
+</section>
+```
+
 # 📦 Integreren
 
 # 🖥️ Testen 
