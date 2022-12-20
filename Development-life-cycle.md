@@ -41,6 +41,9 @@ Voor deze opdracht heb ik de meeste tijd besteed aan de bouwfase. Met behulp van
 </section>
 ```
 
+Om mijn form component te laten zien heb ik een aparte pagina gemaakt met daarin de form. Op de homepagina kun je naar de form door op create story te klikken. Voor nu werkt de form niet, er wordt nog geen post request gestuurd.
+
 # 📦 Integreren
+Voor het online zetten van de website heb ik gebruik gemaakt van Vercel. Het proces vond ik heel soepel gaan. Met een paar kliks staat je site online. Je importeert je git repository van github, drukt op build, hoopt dat er geen errors zijn en het staat online. Wat ook een fijne feature van Vercel is als je nieuwe code pusht naar main op github wordt de nieuwste versie automatisch gepubliceerd.
 
 # 🖥️ Testen 
