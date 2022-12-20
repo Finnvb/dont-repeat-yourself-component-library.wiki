@@ -47,3 +47,4 @@ Om mijn form component te laten zien heb ik een aparte pagina gemaakt met daarin
 Voor het online zetten van de website heb ik gebruik gemaakt van Vercel. Het proces vond ik heel soepel gaan. Met een paar kliks staat je site online. Je importeert je git repository van github, drukt op build, hoopt dat er geen errors zijn en het staat online. Wat ook een fijne feature van Vercel is als je nieuwe code pusht naar main op github wordt de nieuwste versie automatisch gepubliceerd.
 
 # 🖥️ Testen 
+Ik heb niet veel tijd besteed aan de testfase. Ik ben voornamelijk bezig geweest met het werkend krijgen van de componenten. Kijken of de juiste props worden meegegeven aan de componenten, kijken of de layout klopt op mobiel etc.
