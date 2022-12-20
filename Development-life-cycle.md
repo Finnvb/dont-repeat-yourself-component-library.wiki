@@ -7,7 +7,7 @@ Een van de [user stories](https://github.com/fdnd-agency/ilojo-bar/issues) was o
 Bij deze opdracht heb ik geen schetsen gemaakt van de Ilojo Bar website. Wel heb ik dat gedaan in de `building block` [deeltaak](https://github.com/Finnvb/dont-repeat-yourself-component-building-block/wiki) waarin ik een form component heb gemaakt. In de Wiki vind je verschillende variaties aan schetsen (papier en Figma) die ik heb gemaakt. Met behulp van een Morphological chart ben ik tot deze verschillende variaties gekomen.
 
 # 🔨 Bouwen
-Voor deze opdracht heb ik de meeste tijd besteed aan de bouwfase. Met behulp van de Ilojo Bar component library heb ik weer een website gemaakt voor de Ilojo Bar.
+Voor deze opdracht heb ik de meeste tijd besteed aan de bouwfase. Met behulp van de Ilojo Bar component library heb ik weer een website gemaakt voor de Ilojo Bar. Het eerste wat ik heb gedaan is mijn code van een eerdere sprint overgenomen en de desbetreffende packages geïnstalleerd. Vervolgens heb ik de [component library](https://www.npmjs.com/package/ilojo-bar-components) geïnstalleerd door `npm install ilojo-bar-components` in te voeren in de terminal. Daarna heb ik verschillende componenten gebruikt uit deze library zoals de header, footer, clock etc. om de pagina's te bouwen.
 
 # 📦 Integreren
 
